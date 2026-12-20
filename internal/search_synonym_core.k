@@ -1,4 +1,4 @@
-namespace core;
+namespace search_synonym_core;
 
 import std;
 
