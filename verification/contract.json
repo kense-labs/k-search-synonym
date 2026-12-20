@@ -1,0 +1,8 @@
+{
+  "scope": "同义词等价组查询扩展器，查找词项所属同义组并在 max_terms 上限内去重扩展，支持无同义词原样保留。",
+  "domain": "词项编号 0..5 与扩展上限 0..4 共 24 组同义词扩展。",
+  "mutant": [
+    "        if grp == target_grp && i != term_id && expanded < max_terms {",
+    "        if grp == target_grp && expanded < max_terms {"
+  ]
+}
