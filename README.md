@@ -1,6 +1,6 @@
 # k-search-synonym
 
-K0711 · 同义词扩展 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0711 · 同义词扩展 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 同义词等价组查询扩展器，查找词项所属同义组并在 max_terms 上限内去重扩展，支持无同义词原样保留。
 
@@ -11,7 +11,7 @@ K0711 · 同义词扩展 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import search_synonym;`：
 
 ```sh
-k add kense-labs/k-search-synonym --version "^0.1.0"
+k add kense-labs/k-search-synonym --version "^0.1.1"
 k lock
 k audit
 ```
