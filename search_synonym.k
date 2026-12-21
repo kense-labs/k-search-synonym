@@ -10,12 +10,12 @@ struct ExpandReply {
     added_synonyms: i64  = 0,
 }
 
-fn synonym_diagnostic(rc: i64) -> const u8[:] {
+inline fn synonym_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "invalid query term id or max_terms";
 }
 
-fn expand_query(term_id: i64, max_terms: i64) -> ExpandReply {
+inline fn expand_query(term_id: i64, max_terms: i64) -> ExpandReply {
     if term_id <= 0 || max_terms <= 0 {
         return ExpandReply { ok: false, rc: 1, total_terms: 0, added_synonyms: 0 };
     }
